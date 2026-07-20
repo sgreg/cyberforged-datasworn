@@ -5,10 +5,10 @@ ruleset: starforged
 <<: &Source
   title: 'Cyberforged'
   authors:
-    - name: Homebrewster
-  license: https://creativecommons.org/licenses/by-sa/4.0
+    - name: Tim Tuinstra
+  license: https://creativecommons.org/licenses/by/4.0
   url: https://the-homebrewster.itch.io/cyberforged
-  date: 2023-11-17
+  date: 2023-11-27
 rules:
   condition_meters:
     health:
@@ -30,11 +30,11 @@ rules:
   impacts:
     heat:
       label: heat
-      description: TBD
+      description: ""
       contents:
         blackmailed:
           label: blackmailed
-          description: TBD
+          description: ""
   special_tracks:
     quests_legacy:
       label: missions
@@ -44,7 +44,7 @@ rules:
       description: Create connections and build relationships.
     discoveries_legacy:
       label: pay data
-      description: TODO
+      description: ""
   stats:
     iron:
       label: chrome

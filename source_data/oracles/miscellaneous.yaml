@@ -12,10 +12,10 @@ oracles:
       <<: &Source
         title: 'Cyberforged'
         authors:
-          - name: Homebrewster
-        license: https://creativecommons.org/licenses/by-sa/4.0
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
         url: https://the-homebrewster.itch.io/cyberforged
-        date: 2023-11-17
+        date: 2023-11-27
     contents:
       nightclub_names:
         name: Nightclub Names

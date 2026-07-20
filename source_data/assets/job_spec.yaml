@@ -8,10 +8,10 @@ assets:
       <<: &Source
         title: 'Cyberforged'
         authors:
-          - name: Homebrewster
-        license: https://creativecommons.org/licenses/by-sa/4.0
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
         url: https://the-homebrewster.itch.io/cyberforged
-        date: 2023-11-17
+        date: 2023-11-27
     name: Job Spec Assets
     type: asset_collection
     color: &JobSpecAsset.color '#3f7faa'
@@ -100,11 +100,11 @@ assets:
         <<: *JobSpecAsset
         abilities:
           - text: |-
-              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Compile Data](TODO) using your knowledge of zoology, biology, or geology, add +1 and take +1 momentum on a hit. On a strong hit with a match, you also confirm an obscure theory or reveal a surprising aspect of the encounter; mark 1 tick on your discoveries legacy track.
+              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Gather Information](datasworn:move:starforged/adventure/gather_information) using your knowledge of zoology, biology, or geology, add +1 and take +1 momentum on a hit. On a strong hit with a match, you also confirm an obscure theory or reveal a surprising aspect of the encounter; mark 1 tick on your discoveries legacy track.
             enhance_moves:
               - enhances:
                   - 'move:starforged/*/secure_an_advantage'
-                   # TODO compile data
+                  - move:starforged/adventure/gather_information
                 roll_type: action_roll
                 trigger:
                   conditions:
@@ -149,27 +149,39 @@ assets:
                   conditions:
                     - text: When you move between city districts with urgency
           - text: |-
-              When you make a move by taking a risky action to pacify, avoid, or outwit a creature (decide before rolling), you may reroll any dice, but must Lose Momentum (-2).
-            enhance_moves:
-              - roll_type: action_roll
-                trigger:
-                  conditions:
-                    - text: When you make a move by taking a risky action to pacify
-          - text: |-
-              You are skilled at urban survival When you [Resupply](datasworn:move:starforged/recover/resupply) to scavenge resources in any natural and urban setting, take +1 supply on a hit. When you [Face Danger](datasworn:move:starforged/adventure/face_danger) against an environmental or animalistic threat, add +1 and take +1 momentum on a hit.
+              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) by charting the way forward, [Face Danger](datasworn:move:starforged/adventure/face_danger) to find a path around a hazard, or [Gather Information](datasworn:move:starforged/adventure/gather_information) about a location by studying your charts, add +1 and take +1 momentum on a hit.
             enhance_moves:
               - enhances:
-                  - move:starforged/recover/resupply
+                  - 'move:starforged/*/secure_an_advantage'
                 roll_type: action_roll
                 trigger:
                   conditions:
-                    - text: To scavenge resources in any natural and urban setting
+                    - text: By charting the way forward
               - enhances:
                   - 'move:starforged/*/face_danger'
                 roll_type: action_roll
                 trigger:
                   conditions:
-                    - text: Against an environmental or animalistic threat
+                    - text: To find a path around a hazard
+              - enhances:
+                  - move:starforged/adventure/gather_information
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - text: About a location by studying your charts
+          - text: |-
+              Once per expedition, when you or an ally [Undertake an Expedition](datasworn:move:starforged/exploration/undertake_an_expedition) and score a weak hit or miss, you may ignore that result, plot an alternate path, and make it an automatic strong hit.
+            enhance_moves:
+              - enhances:
+                  - move:starforged/exploration/undertake_an_expedition
+                roll_type: action_roll
+                trigger:
+                  conditions:
+                    - roll_options: null
+                      method: null
+                      by:
+                        player: true
+                        ally: true
       vestige:
         name: Vestige
         type: asset

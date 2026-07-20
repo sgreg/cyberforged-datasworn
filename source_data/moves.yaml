@@ -5,18 +5,18 @@ ruleset: starforged
 <<: &Source
   title: 'Cyberforged'
   authors:
-    - name: Homebrewster
-  license: https://creativecommons.org/licenses/by-sa/4.0
+    - name: Tim Tuinstra
+  license: https://creativecommons.org/licenses/by/4.0
   url: https://the-homebrewster.itch.io/cyberforged
-  date: 2023-11-17
+  date: 2023-11-27
 moves:
   heat:
     name: Heat Moves
     type: move_category
     _source:
       <<: *Source
-    summary: TBD
-    description: TBD
+    summary: ""
+    description: ""
     contents:
       endure_heat:
         name: Endure Heat
@@ -137,7 +137,7 @@ moves:
           strong_hit:
             text: On a __strong hit__, you may call in a few favors to regain what was lost. Envision a new safehouse and how you come by it, and recover half (rounded down) of the assets lost during the eviction. This comes without conditions.
           weak_hit:
-            text: On a __weak hit__, you may call in a few favors to regain what was lost, but you owe someone. Envision a new safehouse and how you come by it, and recover half (rounded down) of the assets lost during the eviction, but you must [Accept a Contract](TODO) at formidable level and complete it first.
+            text: On a __weak hit__, you may call in a few favors to regain what was lost, but you owe someone. Envision a new safehouse and how you come by it, and recover half (rounded down) of the assets lost during the eviction, but you must [Accept The Contract](datasworn:move:cyberforged/contract/accept_a_contract) at formidable level and complete it first.
           miss:
             text: On a __miss__, you may call in a few favors to regain what was lost, but you owe someone. Envision a new safehouse and how you come by it, but you must [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) at formidable level that is against your nature, forces you to Break your Contract on another contract, or is in the service of an enemy, and complete it first.
         _source:

@@ -8,10 +8,10 @@ assets:
       <<: &Source
         title: 'Cyberforged'
         authors:
-          - name: Homebrewster
-        license: https://creativecommons.org/licenses/by-sa/4.0
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
         url: https://the-homebrewster.itch.io/cyberforged
-        date: 2023-11-17
+        date: 2023-11-27
     name: Module Assets
     type: asset_collection
     color: &ModuleAsset.color '#7f5a90'
@@ -21,7 +21,7 @@ assets:
         type: asset
         <<: &ModuleAsset
           category: Module
-          shared: true # TODO is it shared?
+          shared: true
           color: *ModuleAsset.color
           _source:
             <<: *Source
@@ -42,14 +42,14 @@ assets:
                   conditions:
                     - text: To detect a hidden threat in or around the safehouse'
           - text: |-
-              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Compile Data](TODO) by scanning your safehouse's surroundings or analyzing an object within the sensors' range, choose one and take +1 momentum on a hit.
+              When you [Secure an Advantage](datasworn:move:starforged/adventure/secure_an_advantage) or [Gather Information](datasworn:move:starforged/adventure/gather_information) by scanning your safehouse's surroundings or analyzing an object within the sensors' range, choose one and take +1 momentum on a hit.
               
                 * Manual scan: Add +1.
                 * Automated scan: Instead of rolling the action die, make it the value of your safehouse's secrecy.
             enhance_moves:
               - enhances:
                   - 'move:starforged/*/secure_an_advantage'
-                  # TODO Compile Data
+                  - move:starforged/adventure/gather_information
                 roll_type: action_roll
           - text: |-
               When you must [Overcome Forceful Eviction](datasworn:move:cyberforged/heat/overcome_forceful_eviction), you may reroll one of the challenge dice once BEFORE discarding this asset along with everything else.

@@ -8,10 +8,10 @@ assets:
       <<: &Source
         title: 'Cyberforged'
         authors:
-          - name: Homebrewster
-        license: https://creativecommons.org/licenses/by-sa/4.0
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
         url: https://the-homebrewster.itch.io/cyberforged
-        date: 2023-11-17
+        date: 2023-11-27
     name: Lifestyle Assets
     type: asset_collection
     color: &LifestyleAsset.color '#495790'
@@ -94,11 +94,11 @@ assets:
                   conditions:
                     - text: Any time you spend significant time in your home, rather than your safe house
           - text: |-
-              You have a day job (or had one). Envision the consequences of having (had) a job to your narrative. Even when you leave that job, you retain this asset and benefits. When you roll [Use a Contact](datasworn:move:cyberforged/connection/use_a_connection) or [Make Contact](datasworn:move:starforged/connection/make_a_connection) with one of your (ex-)coworkers, add +1 to the roll and take +1 spirit OR +1 momentum on a hit. Envision how the interaction lifted your spirits or helped you press on.
+              You have a day job (or had one). Envision the consequences of having (had) a job to your narrative. Even when you leave that job, you retain this asset and benefits. When you roll [Use a Contact](datasworn:move:cyberforged/connection/use_a_connection) or [Forge a Contact](datasworn:move:cyberforged/connection/forge_a_contact) with one of your (ex-)coworkers, add +1 to the roll and take +1 spirit OR +1 momentum on a hit. Envision how the interaction lifted your spirits or helped you press on.
             enhance_moves:
               - enhances:
                   - move:cyberforged/connection/use_a_connection
-                  - move:starforged/connection/make_a_connection # TODO this should be a "Make Contact" CF move (?)
+                  - move:cyberforged/connection/forge_a_contact
                 roll_type: action_roll
                 trigger:
                   conditions:
@@ -172,11 +172,11 @@ assets:
                   conditions:
                     - text: Any time you want to
           - text: |-
-              You know how to get things anywhere you are in the urban city-scape, and can get anything running in the field. When you make the [Hustle](TODO) move add +1 and take an additional +1 supply. When you make the [Repair](datasworn:move:starforged/recover/repair) move 'In the field', add +1 repair point on
+              You know how to get things anywhere you are in the urban city-scape, and can get anything running in the field. When you make the [Resupply](datasworn:move:starforged/recover/resupply) move add +1 and take an additional +1 supply. When you make the [Repair](datasworn:move:starforged/recover/repair) move 'In the field', add +1 repair point on
             enhance_moves:
               - enhances:
-                  # TODO: hustle
                   - move:starforged/recover/resupply
+                  - move:starforged/recover/repair
                 roll_type: action_roll
               - enhances:
                   - move:starforged/recover/repair

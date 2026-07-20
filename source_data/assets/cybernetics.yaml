@@ -8,10 +8,10 @@ assets:
       <<: &Source
         title: 'Cyberforged'
         authors:
-          - name: Homebrewster
-        license: https://creativecommons.org/licenses/by-sa/4.0
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
         url: https://the-homebrewster.itch.io/cyberforged
-        date: 2023-11-17
+        date: 2023-11-27
     name: Cybernetics Assets
     type: asset_collection
     color: &CyberneticsAsset.color '#3d8b8a'
@@ -47,7 +47,7 @@ assets:
                     conditions:
                       - text: When you make a move directly aided by the bioware
             - text: |-
-                Whenever you [Face Death](datasworn:move:starforged/threshold/face_death), you may add +essence. When you must [Endure Harm](datasworn:move:starforged/suffer/endure_harm), reduce its severity by 1 (minimum 1). If you roll a miss on [Endure Harm](datasworn:move:starforged/suffer/endure_harm), you may choose to mark your Bioware as Broken instead.
+                Whenever you [Face Death](datasworn:move:starforged/threshold/face_death), you may add +2. When you must [Endure Harm](datasworn:move:starforged/suffer/endure_harm), reduce its severity by 1 (minimum 1). If you roll a miss on [Endure Harm](datasworn:move:starforged/suffer/endure_harm), you may choose to mark your Bioware as Broken instead.
               enhance_moves:
                 - enhances:
                     - move:starforged/threshold/face_death
@@ -87,7 +87,7 @@ assets:
                     - move:starforged/threshold/face_death
                   roll_type: action_roll
             - text: |-
-                You improve your interface with the cyberware, causing it to function in a less invasive manner. If you are using the Essence optional rules, clear one box. Otherwise, immediately mark two ticks on your Network legacy track. Any time you must [Face Danger](datasworn:move:starforged/adventure/face_danger) for your cyberware against being hacked, roll +1 and take +1 momentum on a hit.
+                You improve your interface with the cyberware, causing it to function in a less invasive manner. Immediately mark two ticks on your Network legacy track. Any time you must [Face Danger](datasworn:move:starforged/adventure/face_danger) for your cyberware against being hacked, roll +1 and take +1 momentum on a hit.
               enhance_moves:
                 - enhances:
                     - 'move:starforged/*/face_danger'

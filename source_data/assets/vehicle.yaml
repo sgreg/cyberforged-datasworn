@@ -8,10 +8,10 @@ assets:
       <<: &Source
         title: 'Cyberforged'
         authors:
-          - name: Homebrewster
-        license: https://creativecommons.org/licenses/by-sa/4.0
+          - name: Tim Tuinstra
+        license: https://creativecommons.org/licenses/by/4.0
         url: https://the-homebrewster.itch.io/cyberforged
-        date: 2023-11-17
+        date: 2023-11-27
     name: Vehicle Assets
     type: asset_collection
     color: &VehicleAsset.color '#6b7a8f'
@@ -45,42 +45,31 @@ assets:
                     is_impact: true
         abilities:
           - text: |-
-              When you make a move in your workshop to craft, modify, deactivate, or disassemble a device or machine, you may reroll your action die if its value is less than your safehouse's integrity.
-            enhance_moves:
-              - roll_type: action_roll
-                trigger:
-                  conditions:
-                    - text: When you make a move in your workshop to craft, modify, deactivate, or disassemble a device or machine
-          - text: |-
-              When you [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) to undertake a long-term engineering project (extreme or greater), reroll any dice. When you obtain a crucial part or resource, mark progress on the contract and take +2 momentum. When you devote extended time to the project in your workshop [Face Danger](datasworn:move:starforged/adventure/face_danger) and add +1. On a hit, mark progress. On a strong hit with a match, mark progress twice. When you [Complete the Contract](datasworn:move:cyberforged/contract/complete_the_contract) and score a hit, mark one extra box on your quests legacy track.
+              The Zatan Aero is a comfortable and unassuming mid-range company car, with the latest auto-steering and entertainment features. When you [Accept a Contract](datasworn:move:cyberforged/contract/accept_a_contract) in a new part of town, take +2 momentum before the roll.
             enhance_moves:
               - enhances:
                   - move:cyberforged/contract/accept_a_contract
                 roll_type: action_roll
                 trigger:
                   conditions:
-                    - text: To undertake a long-term engineering project (extreme or greater)
-              - enhances:
-                  - 'move:starforged/*/face_danger'
-                roll_type: action_roll
-                trigger:
-                  conditions:
-                    - text: When you devote extended time to the project in your workshop
-              - enhances:
-                  - move:cyberforged/contract/complete_the_contract
-                roll_type: progress_roll
-                trigger:
-                  conditions:
-                    - text: To complete the engineering project
+                    - text: In a new part of town
           - text: |-
-              When you [Check Your Gear](datasworn:move:starforged/adventure/check_your_gear) for explosives or ammunition, add +2 and take +1 momentum on a hit.
+              When you move to blend into traffic during a chase, or while hunted, and roll +shades, you may add +integrity to the roll.
             enhance_moves:
-              - enhances:
-                  - move:starforged/adventure/check_your_gear
-                roll_type: action_roll
+              - roll_type: action_roll
                 trigger:
                   conditions:
-                    - text: For explosives or ammunition
+                    - text: When you move to blend into traffic during a chase, or while hunted
+                      roll_options:
+                        - using: stat
+                          stat: shades
+          - text: |-
+              When you push this vehicle to its limits while driving, you may take an automatic strong hit. If you do, [Withstand Damage](datasworn:move:starforged/suffer/withstand_damage) (-2).
+            enhance_moves:
+              - roll_type: progress_roll
+                trigger:
+                  conditions:
+                    - text: When you push this vehicle to its limits while driving
       militech_jet:
         name: MiliTech Jet
         type: asset
@@ -114,7 +103,7 @@ assets:
                   - move:starforged/combat/clash
                 roll_type: action_roll
           - text: |-
-              When you personally defeat a notable foe in your jet, envision the victory mark you make on the fuselage. Tally your victories in this box. For every five, mark 2 ticks on your Rep legacy track.
+              When you personally defeat a notable foe in your jet, envision the victory mark you make on the fuselage. Tally your victories in this box. For every five, mark 2 ticks on your Mission legacy track.
             enhance_moves:
               - roll_type: action_roll
                 trigger:
@@ -254,17 +243,11 @@ assets:
         attachments:
           max: 2
           assets:
-            - 'asset:starforged/module/*'
+            - 'asset:cyberforged/module/*'
         requirement: Restricted
         abilities:
           - text: |-
-              Your repurposed cross-country shipping truck with city
-              plates can carry up to fifteen (15) people and their
-              equipment. For every module installed, reduce that number by
-              five. Up to 2 modules can be installed into the Truck,
-              purchased separately and lost once this asset is lost. When you
-              first get this asset as part of character creation, you may
-              # TODO
+              Your repurposed cross-country shipping truck with city plates can carry up to fifteen (15) people and their equipment. For every module installed, reduce that number by five. Up to 2 modules can be installed into the Truck, purchased separately and lost once this asset is lost. When you first get this asset as part of character creation, you may choose one module now without counting it towards your asset limit.
           - text: |-
               Your truck has been supplied with legal RFID chips to become completely legitimate on any city street. For the purposes of automated police scanning and heat, assume this vehicle is Basic rather than Restricted. If a real officer confronts you, you may still have to present papers, but add +1 to any roll convincing them otherwise.
           - text: |-
